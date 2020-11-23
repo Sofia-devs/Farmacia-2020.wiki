@@ -1,11 +1,17 @@
 Welcome to the Farmacia-2020 wiki!
 
 Desarrolladores: 
+
 Yabel Blázquez Abad
+
 Álvaro García Queiruga
+
 Sofía González Rodríguez
+
 Claudia Sánchez 
+
 Lola Sánchez 
+
 Sergio Uceda Díaz
 
 Plataforma: PC
