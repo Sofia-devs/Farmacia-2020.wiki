@@ -28,10 +28,18 @@ Se da lugar así a la presentación de los botones de información acerca de los
 Por último, se le mostrará al jugador la opción de pausar y reanudar el juego. 
 
 Diagrama, Assets y Programación necesarios:
-[DIS_02_Diagrama_01](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
+[DIS_02_Diagrama_03](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
 
+# Game Loop Principal
 
+Cuando un evento surja en el mundo (ya sea exceso o ausencia de un recurso, o incluso factores externos implementados en un futuro) el jugador siempre tendrá que responder de dos formas posibles. 
+La primera de ellas es la redistribución de los recursos que ya tenga almacenados en un punto.
+La segunda es la obtención de más recursos porque en ese momento no los posee. Para la obtención de dichos recursos, en función del punto del guión en el que se encuentre, tendrá que, o bien aumentar la producción o completar un minijuego. 
 
+Tras estas dos posibles acciones, el sistema tendrá en cuenta si se ha excedido en la obtención de dichos recursos. Si se ha excedido, esto provocará una crisis del sistema que deberá solucionar volviendo a realizar el game loop principal desde el punto correspondiente para resolverla. 
+
+Diagrama, Assets y Programación necesarios:
+[DIS_02_Diagrama_04](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
 
 
 
