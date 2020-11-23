@@ -1,4 +1,5 @@
 Título del juego: Renal Conqueror
+
 Año de lanzamiento: 2021
 
 Desarrolladores: 
