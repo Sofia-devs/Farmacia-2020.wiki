@@ -1,0 +1,3 @@
+# Valle Riñones
+
+Dos grandes montañas encierran un valle entre sí por donde pasa el río antes de salir al mar. Un gran puente conecta ambos lados del río y partes del poblado. Sus habitantes se sirven de los sedimentos que traen las aguas para obtener minerales, pero también para mover los mecanismos hidráulicos de las minas de ambas montañas. El poblado se centra en la minería y los productos que pueden forjar de los minerales que obtienen. Los habitantes visten ropas de trabajo oscurecidas por su labor en la mina, haciendo contraste con sus originales azules y blancos.
