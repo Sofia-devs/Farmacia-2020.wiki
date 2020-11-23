@@ -22,5 +22,5 @@
 
 ### Ambiental
 
-- Ciudad Riñón (Consultar Valle Riñones en Descripción Zonas y Personajes) 
+- Ciudad Riñón (Consultar [Valle Riñones](https://github.com/Sofia-devs/Farmacia-2020/wiki/Descripci%C3%B3n-Personajes-y-Zonas)) 
 - Animación Río Fluyendo (2-5 frames)
