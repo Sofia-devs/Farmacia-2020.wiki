@@ -22,5 +22,5 @@
 
 ### Ambiental
 
-- Ciudad Riñón (Consultar Valle Riñones en Descripción de Zonas y Personajes) 
+- Ciudad Riñón (Consultar Valle Riñones en Descripción Zonas y Personajes) 
 - Animación Río Fluyendo (2-5 frames)
