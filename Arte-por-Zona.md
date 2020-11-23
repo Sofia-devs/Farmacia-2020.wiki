@@ -1,9 +1,12 @@
 # Inicio
 
 ## UI
-- ART_03_Inicio_Botón_01 : "Play"
-- Botón "Settings"
-- Botón "Close"  
+ Los tres botones de esta pantalla serán rectangulares con los bordes redondeados. 
+
+- Botón "Play" (ART_03_Inicio_Botón_01): será más grande para situarse en el centro. 
+- El botón de "Settings"(ART_03_Inicio_Botón_02) contendrá un dibujo de un engranaje en su interior.
+- El botón de "Close"(ART_03_Inicio_Botón_03) contendrá un dibujo de una cruz en su interior.
+ 
 (Consultar [Arte Interfaz ](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte-Interfaz))
 
 # Tutorial
