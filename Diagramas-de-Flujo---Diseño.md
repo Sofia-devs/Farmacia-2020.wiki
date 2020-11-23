@@ -49,6 +49,20 @@ Cuando el sistema no detecte ninguna interacción del jugador con el propio vide
 Diagrama, Assets y Programación necesarios:
 [DIS_02_Diagrama_06](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
 
+# Aumento de Renina
+Mecánica mostrada en el tutorial, en la que se basa el flujo del guión propuesto para el proyecto. 
+
+El jugador podrá decidir aumentar o estabilizar la producción de renina, en función de lo que esté ocurriendo en el mapa, y de lo que el jugador considere necesario para avanzar. 
+
+En el caso óptimo el jugador aumentará la producción de la renina hasta que su indicador se halle entre los márgenes indicados, y podrá enviarla a su siguiente destino. 
+En un segundo caso, conseguirá la cantidad necesaria de renina, y excederse, lo cual provocará una crisis hipertensiva en el sistema que deberá solucionar. 
+
+En cualquiera de esos casos, deberá enviar la cantidad correcta de renina a la siguiente ubicación, pulsando en el botón de "Send To", y elegirá el destino al que enviarlo. 
+
+Diagrama, Assets y Programación necesarios:
+[DIS_02_Diagrama_07](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
+
+
 
 
 
