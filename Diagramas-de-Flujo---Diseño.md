@@ -71,6 +71,8 @@ Si en vez de obtener Angiotensinógeno, recoge otro material, se le penalizará.
 
 Cuando obtenga la cantidad de Angiotensinógeno necesaria, habrá ganado el minijuego y podrá pasar a la siguiente fase del flujo del guión. 
 
+[DIS_02_Diagrama_08](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
+
 
 
 
