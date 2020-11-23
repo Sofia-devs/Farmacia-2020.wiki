@@ -62,6 +62,14 @@ En cualquiera de esos casos, deberá enviar la cantidad correcta de renina a la 
 Diagrama, Assets y Programación necesarios:
 [DIS_02_Diagrama_07](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
 
+# Angiotensina I
+
+Para obtener la Angiotensina I, el jugador deberá superar un breve minijuego, que representará la búsqueda del Angiotensinógeno, y su captura, para unirlo a la renina y así obtener Angiotensina I. 
+
+En este minijuego, una serie de materiales pasarán de un lado a otro de la pantalla de forma unidireccional y lineal. Entre estos materiales se encontrará el Angiotensinógeno. El jugador encarnará a un pescador, que tratará de atrapar dicho material, evitando el resto de materiales.
+Si en vez de obtener Angiotensinógeno, recoge otro material, se le penalizará.  
+
+Cuando obtenga la cantidad de Angiotensinógeno necesaria, habrá ganado el minijuego y podrá pasar a la siguiente fase del flujo del guión. 
 
 
 
