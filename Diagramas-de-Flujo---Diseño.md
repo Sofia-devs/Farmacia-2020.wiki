@@ -28,7 +28,8 @@ Se da lugar así a la presentación de los botones de información acerca de los
 Por último, se le mostrará al jugador la opción de pausar y reanudar el juego. 
 
 Diagrama, Assets y Programación necesarios:
-[DIS_02_Diagrama_03](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
+[DIS_02_Diagrama_03](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG): Para acceder al diseño Macro del Tutorial
+[DIS_02_Diagrama_04](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG): Para acceder al diseño Micro del Tutorial
 
 # Game Loop Principal
 
@@ -39,7 +40,7 @@ La segunda es la obtención de más recursos porque en ese momento no los posee.
 Tras estas dos posibles acciones, el sistema tendrá en cuenta si se ha excedido en la obtención de dichos recursos. Si se ha excedido, esto provocará una crisis del sistema que deberá solucionar volviendo a realizar el game loop principal desde el punto correspondiente para resolverla. 
 
 Diagrama, Assets y Programación necesarios:
-[DIS_02_Diagrama_04](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
+[DIS_02_Diagrama_05](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
 
 
 
