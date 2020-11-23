@@ -2,9 +2,10 @@
 
 ## UI
 
-- Botón "["Play"](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte-Interfaz)"
-- Botón ["Settings"](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte-Interfaz)
-- Botón ["Close"](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte-Interfaz)
+- Botón "Play"
+- Botón "Settings"
+- Botón "Close"  
+(Consultar [Arte Interfaz ](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte-Interfaz))
 
 # Tutorial
 
