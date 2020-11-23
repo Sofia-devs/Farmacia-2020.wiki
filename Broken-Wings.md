@@ -1,4 +1,6 @@
-Welcome to the Farmacia-2020 wiki!
+Título del juego: Broken Wings
+
+Año de lanzamiento 2021
 
 Desarrolladores: 
 
