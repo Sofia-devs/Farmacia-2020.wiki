@@ -69,7 +69,7 @@ Para obtener la Angiotensina I, el jugador deberá superar un breve minijuego, q
 En este minijuego, una serie de materiales pasarán de un lado a otro de la pantalla de forma unidireccional y lineal. Entre estos materiales se encontrará el Angiotensinógeno. El jugador encarnará a un pescador, que tratará de atrapar dicho material, evitando el resto de materiales.
 Si en vez de obtener Angiotensinógeno, recoge otro material, se le penalizará.  
 
-Cuando obtenga la cantidad de Angiotensinógeno necesaria, habrá ganado el minijuego y podrá pasar a la siguiente fase del flujo del guión. 
+Cuando obtenga la cantidad de Angiotensinógeno necesaria, habrá ganado el minijuego y podrá pasar a la siguiente fase del flujo del [guión](https://github.com/Sofia-devs/Farmacia-2020/wiki/Diagramas-de-Flujo---Dise%C3%B1o#game-loop-principal). 
 
 [DIS_02_Diagrama_08](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
 
