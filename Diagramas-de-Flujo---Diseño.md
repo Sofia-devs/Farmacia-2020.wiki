@@ -28,7 +28,7 @@ Se da lugar así a la presentación de los botones de información acerca de los
 Por último, se le mostrará al jugador la opción de pausar y reanudar el juego. 
 
 Diagrama, Assets y Programación necesarios:  
-[DIS_02_Diagrama_03](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG): Para acceder al diseño Macro del Tutorial
+[DIS_02_Diagrama_03](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG): Para acceder al diseño Macro del Tutorial  
 [DIS_02_Diagrama_04](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG): Para acceder al diseño Micro del Tutorial
 
 # Game Loop Principal
