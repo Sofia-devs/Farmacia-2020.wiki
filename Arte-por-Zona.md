@@ -2,9 +2,9 @@
 
 ## UI
 
-- Botón Jugar
-- Botón Ajustes
-- Botón Cerrar
+- Botón "["Play"](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte-Interfaz)"
+- Botón ["Settings"](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte-Interfaz)
+- Botón ["Close"](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte-Interfaz)
 
 # Tutorial
 
