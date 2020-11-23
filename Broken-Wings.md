@@ -4,12 +4,14 @@ Año de lanzamiento: 2021
 
 Desarrolladores: 
 
-> Yabel Blázquez Abad
-> Álvaro García Queiruga
-> Sofía González Rodríguez
-> Claudia Sánchez 
-> Lola Sánchez 
-> Sergio Uceda Díaz
+> > Yabel Blázquez Abad
+> > Álvaro García Queiruga
+> > Sofía González Rodríguez
+> > Claudia Sánchez 
+> > Lola Sánchez 
+> > Sergio Uceda Díaz
+***
+
 
 Plataforma: PC
 
