@@ -1,8 +1,7 @@
 # Inicio
 
 ## UI
-
-- Botón "Play"
+- ART_03_Inicio_Botón_01 : "Play"
 - Botón "Settings"
 - Botón "Close"  
 (Consultar [Arte Interfaz ](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte-Interfaz))
@@ -34,8 +33,14 @@
   - Botón "Stabilize Production"
   - Indicador Cantidad de Renina
   - Botón "Send To"  
+- Botón "Play / Pause"  
 (Consultar [Arte Interfaz](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte-Interfaz))
 
+# Sistema de Ayuda
+
+## UI
+
+- Bocadillo de diálogo (Consultar Arte Interfaz)
 
 
 
@@ -44,3 +49,6 @@
 
 
 
+
+
+***
