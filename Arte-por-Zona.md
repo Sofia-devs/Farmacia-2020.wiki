@@ -33,7 +33,8 @@
   - Botón "Increase Production"
   - Botón "Stabilize Production"
   - Indicador Cantidad de Renina
-  - Botón "Send To"
+  - Botón "Send To"  
+(Consultar [Arte Interfaz](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte-Interfaz))
 
 
 
