@@ -8,7 +8,8 @@ Cuando desee llegar a una determinada ciudad, deberá desplazarse en el mapa has
 
 ## Gestión de Recursos
 
-- Renina: El jugador tendrá la opción 
+- Renina: El jugador deberá aumentar o disminuir la producción de este recurso, en función de lo que el sistema requiera para mantener el equilibrio, pues es el inicio de todo el proceso que permite aumentar o disminuir la presión. 
+También deberá encargarse de distribuirla para que no haya un excedente de este recurso y se generen desequilibrios graves, provocando crisis hipertensiva.  
 
 ## Combate 
 
