@@ -36,11 +36,12 @@ El contenedor hace referencia al marco que envolverá a la barra que proporciona
 El contenido hace referencia a la barra que rellenará el marco contenedor. Será un único asset que contendrá los 3 colores indicadores del estado del sistema (Rojo en los extremos, Amarillo en la zona intermedia de la barra, Verde en el centro de la barra).
 - Botón de Recursos
   - Botón "Renin Storage" (ART_03_EnJuego_Botón_01)
-  - Botón "Send To" ART_03_EnJuego_BotónSendTo (Botón_02)
-  - Botón "Stabilize Production"
-  - Botón "Increase Production" 
-- Botón "Play / Pause"  
-(Consultar [Arte Interfaz](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte-Interfaz))
+  - Botón "Send To" (ART_03_EnJuego_Botón_02)
+  - Botón "Increase Production" (ART_03_EnJuego_Botón_03)
+  - Botón "Stabilize Production" (ART_03_EnJuego_Botón_04)
+
+- Botón "Play" (ART_03_EnJuego_Botón_05)
+- Botón "Pause" (ART_03_EnJuego_Botón_06)
 
 # Sistema de Ayuda
 
