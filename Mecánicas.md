@@ -15,7 +15,7 @@ También deberá encargarse de distribuirla para que no haya un excedente de est
 
 ## Combate 
 
-- Minijuego Angiotensina I: El jugador se enfrentará a un reto en el que deberá de identificar los distintos recursos que fluyen por el río, y únicamente recoger aquellos que sean necesarios.  
+- Minijuego Angiotensina I: El jugador se enfrentará a un reto en el que deberá de identificar los distintos recursos que fluyen por el río, y únicamente recoger aquellos que sean necesarios.
 
 En este caso, su personaje estará situado en un punto del flujo de recursos, y dispondrá de un área de acción. Cuando interactúe y active dicha área, esta recogerá los recursos que se encuentren en ella. 
 
