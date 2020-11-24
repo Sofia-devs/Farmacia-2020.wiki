@@ -20,16 +20,20 @@
 
 ### Assets
 
-- Barco de Transporte para la Renina (ART_02_Assets_Riñones_BarcoTransporteRenina) Se tratará de un práctico barco que transportará los recursos de una zona a otra.
+- Barco de Transporte para la Renina (ART_02_Assets_Riñones_BarcoTransporteRenina) Se tratará de un práctico barco que transportará los recursos de una zona a otra. Propulsado a vapor, viajará por los ríos del mapa.
 
 ### Ambiental
 
-- Ciudad Riñón (Consultar [Valle Riñones](https://github.com/Sofia-devs/Farmacia-2020/wiki/Descripci%C3%B3n-Personajes-y-Zonas)) 
-- Animación Río Fluyendo (2-5 frames)
+- Mapa 
+- Ciudad Riñón (ART_02_Ambiental_Riñones_Background) Consultar [Valle Riñones](https://github.com/Sofia-devs/Farmacia-2020/wiki/Descripci%C3%B3n-Personajes-y-Zonas) 
+- Animación Río Fluyendo (ART_02_Ambiental_Ríos_Fluir_Frame_01, ART_02_Ambiental_Ríos_Fluir_Frame_02) es una sencilla animación que dotará de vida a los ríos, simulando que el agua fluye por ellos. 
 
 ## UI
 
-- Barra de Presión (Interfaz)
+- Barra de Presión (ART_03_EnJuego_BarraPresión_Contenedor, ART_03_EnJuego_BarraPresión_Contenido) Se trata del indicador de la presión de todo el mundo. 
+ 
+El contenedor hace referencia al marco que envolverá a la barra que proporciona la información al jugador. Deberá tener implementadas dos marcas, que delimiten cuál es el punto óptimo de presión del sistema. Estas dos marcas coincidirán con la posición y la longitud del segmento verde de la barra en su interior.  
+El contenido hace referencia a la barra que rellenará el marco contenedor. Será un único asset que contendrá los 3 colores indicadores del estado del sistema (Rojo en los extremos, Amarillo en la zona intermedia de la barra, Verde en el centro de la barra).
 - Botón de Recursos
   - Botón "Increase Production"
   - Botón "Stabilize Production"
