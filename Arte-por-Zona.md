@@ -14,8 +14,6 @@
 - El botón de "Audio Bar" (ART_03_Settings_Botón_01) será una barra con un círculo que se desplazará de izquierda a derecha dentro de los límites de la misma, que permitirán aumentar o disminuir el volumen. 
 - El botón de "Close Settings" (ART_03_Settings_Botón_02) será un botón circular con una cruz inscrita, que al pulsarla cerrará los ajustes.
 
-![](https://user-images.githubusercontent.com/61906083/100172528-d95cb300-2ec8-11eb-9fec-bd017b0ebf48.JPG)
-
 # Tutorial
 
 ## Personajes
