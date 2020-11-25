@@ -41,19 +41,15 @@ Está poblado por una tribu aborigen, cuyos miembros respetan al bosque y son re
 
 * ##  Derecho: 
 
-Está poblado por una aldea de leñadores y carpinteros, robustos y pelirrojos. Son cabezotas pero nobles, estrictos en cuanto a las cantidades de obtención para preservar el bosque, no dejan que nadie maltrate al medio y respetan el territorio de los aborígenes, antaño enfrentados. El único claro de su territorio es el en el que viven. Visten pantalones de trabajo y camisas con tirantes.
+En él se distribuyen individuos ermitaños que obtienen sustento de la naturaleza, y respetan el territorio de los aborígenes, antaño enfrentados. De aspecto desaliñado, visten pantalones desgastados y llevan sus pertenencias a cuestas.
 
 # Hígado: Desierto 
 
-El río que llega del estómago y el intestino pasa por un desfiladero desértico en el que es llevado a través de un suelo con estructuras hexagonales, un panal en donde se depositan los residuos a eliminar del río. Están construidos a cada lado de este y varios científicos, calvos, tez tostada y con vestimentas blancas arábigas, comprueban las celdas hexagonales y mueven cestos del río a estas. 
+El río que llega del estómago y el intestino pasa por un desfiladero desértico en el que es llevado a través de un suelo con estructuras hexagonales, un panal en donde se depositan los residuos a eliminar del río. Están construidos a cada lado de este y varios científicos, calvos, de tez tostada y con vestimentas blancas arábigas, comprueban las celdas hexagonales y mueven cestos del río a estas. 
 
-El panal recuerda a las plazas de tintes indios.
+# Estómago: Lago y población colindante
 
-# Estómago: Lago y pueblo
-
-El río pasa por un pueblo de tradición agricultora, que posee un lago como gran reserva de agua. Los campesinos llevan atuendos rurales sencillos, con abundancia de pañuelos y muy coloridos. Se mueven por el pueblo y rellenan tinajas del lago que se llevan a sus casas.
-
-Algunas casas del pueblo tienen elementos steampunk, especialmente los conectados a algunos molinos
+Esta pequeña ciudad industrial está situada junto a un lago, del que obtiene sustento y electricidad, gracias a una rueda hidraúlica colocada en la cascada que precede al lago. Las edificaciones son principalmente de madera y metales sencillos, y sus habitantes visten ropas de lino sencillas con algunos detalles en las zonas de las magas y el cuello.
 
 # Intestino: Campos de Cultivo 
 
