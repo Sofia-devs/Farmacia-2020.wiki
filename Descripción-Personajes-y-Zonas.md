@@ -49,16 +49,16 @@ El río que llega del estómago y el intestino pasa por un desfiladero desértic
 
 # Estómago: Lago y población colindante
 
-Esta pequeña ciudad industrial está situada junto a un lago, del que obtiene sustento y electricidad, gracias a una rueda hidraúlica colocada en la cascada que precede al lago. Las edificaciones son principalmente de madera y metales sencillos, y sus habitantes visten ropas de lino sencillas con algunos detalles en las zonas de las magas y el cuello.
+Esta pequeña ciudad industrial está situada junto a un lago, del que obtiene sustento y electricidad, gracias a una rueda hidraúlica colocada en la cascada que precede al lago. Las edificaciones son principalmente de madera y metales sencillos, y sus habitantes visten ropas de lino sencillas con algunos detalles en las zonas de las mangas y el cuello.
 
 # Intestino: Campos de Cultivo 
 
-Con el agua que llega desde el lago hay una basta extensión de campos de cultivo entorno al río, ricos en la trilogía mediterránea, con especial presencia de trigo. Los habitantes están desperdigados entre sí, repartidos en las parcelas de los cultivos, hay varios molinos y grandes casas rurales. Son una escisión del pueblo del estómago. 
+Con el agua que llega desde el lago hay una basta extensión de campos de cultivo en torno al río, ricos en la trilogía mediterránea, con especial presencia de trigo. Los habitantes trabajan en diversas parcelas de cultivo repartidas por la zona, hay varios molinos y grandes casas rurales. Son una escisión del pueblo del estómago. 
 
 # Valle Riñones: 
 
 ![](https://user-images.githubusercontent.com/61906083/100172619-03ae7080-2ec9-11eb-90fa-827baf7f5f28.jpg)
 
-Dos grandes montañas encierran un valle entre sí. En su entrada tienen un trasvase del río que ayuda a que el agua entre en el valle y después regrese a este. Sus habitantes la usan para mover los mecanismos hidráulicos de las minas de ambas montañas. El poblado se centra en la minería y los productos que pueden forjar de los minerales que obtienen de las glándulas suprarrenales, que crean estalactitas en el interior de las minas, de donde se obtiene la renina. El agua usada para mover los mecanismos se ensucia, y para no contaminar el río, la llevan a una pequeña balsa (vejiga) donde concentran las impurezas. Aprovechándose de ello, también envían a esta las impurezas que detectan cuando llega el río. Los habitantes visten ropas de trabajo oscurecidas por su labor en la mina, haciendo contraste con sus originales azules y blancos. 
+Territorio compuesto por dos grandes montañas que encierran un profundo valle. En su entrada tienen un trasvase del río que ayuda a que el agua entre en el valle y después regrese a este. Sus habitantes la usan para mover los mecanismos hidráulicos de las minas de ambas montañas. La vida en el poblado gira en torno a la minería y los productos que pueden forjar con los minerales obtenidos. El agua usada para mover los mecanismos se ensucia, y para no contaminar el río, la llevan a una pequeña balsa (vejiga) donde se concentran las impurezas. Los habitantes visten ropas de trabajo oscurecidas por su labor en la mina. 
 
 ![](https://user-images.githubusercontent.com/61906083/100172621-03ae7080-2ec9-11eb-90fe-bc8fbf9845cc.JPG)
