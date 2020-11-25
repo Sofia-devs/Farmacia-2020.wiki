@@ -1,5 +1,3 @@
-# Descripción Zonas/Personajes
-
 # Avatar
 
 Varía su expresión y movimientos en función de la situación en la que se encuentre el sistema.
@@ -10,9 +8,10 @@ Varía su expresión y movimientos en función de la situación en la que se enc
 * Alegre con presión adecuada: Sonríe con las cejas alzadas y los ojos bastantes abiertos, ojos un poco brillante.
 * Perdido con presión adecuada: Con la boca entreabierta, los ojos se mueven periódicamente entre mirar al jugador, y algún punto de la pantalla. Una ceja arqueada, con expresión interrogativa. 
 
-Concept 1 
-Concept 2
-Concept 3
+![](https://user-images.githubusercontent.com/61906083/100172617-027d4380-2ec9-11eb-9572-81ae638aaf6d.JPG)
+![](https://user-images.githubusercontent.com/61906083/100172528-d95cb300-2ec8-11eb-9fec-bd017b0ebf48.JPG)
+
+![](https://user-images.githubusercontent.com/61906083/100172618-0315da00-2ec9-11eb-99e8-c387749ed3e0.jpg)
 
 # Cerebro: Círculo Polar Encefálico
 
@@ -62,3 +61,6 @@ Con el agua que llega desde el lago hay una basta extensión de campos de cultiv
 # Valle Riñones: 
 
 Dos grandes montañas encierran un valle entre sí. En su entrada tienen un trasvase del río que ayuda a que el agua entre en el valle y después regrese a este. Sus habitantes la usan para mover los mecanismos hidráulicos de las minas de ambas montañas. El poblado se centra en la minería y los productos que pueden forjar de los minerales que obtienen de las glándulas suprarrenales, que crean estalactitas en el interior de las minas, de donde se obtiene la renina. El agua usada para mover los mecanismos se ensucia, y para no contaminar el río, la llevan a una pequeña balsa (vejiga) donde concentran las impurezas. Aprovechándose de ello, también envían a esta las impurezas que detectan cuando llega el río. Los habitantes visten ropas de trabajo oscurecidas por su labor en la mina, haciendo contraste con sus originales azules y blancos. 
+
+![](https://user-images.githubusercontent.com/61906083/100172619-03ae7080-2ec9-11eb-90fa-827baf7f5f28.jpg)
+![](https://user-images.githubusercontent.com/61906083/100172621-03ae7080-2ec9-11eb-90fe-bc8fbf9845cc.JPG)
