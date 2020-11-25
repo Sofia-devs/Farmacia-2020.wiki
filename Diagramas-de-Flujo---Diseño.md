@@ -83,7 +83,7 @@ Cuando obtenga la cantidad de Angiotensinógeno necesaria, habrá ganado el mini
 [DIS_02_Diagrama_08]
 (https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
 
-Scripts: 
+Scripts:   
 (PRO_01_Minijuego_01_ApariciónRecursos, PRO_01_Minijuego_01_ContadorRecursos, PRO_01_Minijuego_01_RecogerRecursos, PRO_01_Minijuego_01_RecursoErróneo)
 
 
