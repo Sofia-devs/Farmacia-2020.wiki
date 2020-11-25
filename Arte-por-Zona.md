@@ -42,7 +42,7 @@
  
 El contenedor hace referencia al marco que envolverá a la barra que proporciona la información al jugador. Deberá tener implementadas dos marcas, que delimiten cuál es el punto óptimo de presión del sistema. Estas dos marcas coincidirán con la posición y la longitud del segmento verde de la barra en su interior.  
 El contenido hace referencia a la barra que rellenará el marco contenedor. Será un único asset que contendrá los 3 colores indicadores del estado del sistema (Rojo en los extremos, Amarillo en la zona intermedia de la barra, Verde en el centro de la barra).
-- Botón de Recursos
+- Fondo de Botón de Recursos  
   - Botón "Renin Storage" (ART_03_EnJuego_Botón_01)
   - Botón "Send To" (ART_03_EnJuego_Botón_02)
   - Botón "Increase Production" (ART_03_EnJuego_Botón_03)
