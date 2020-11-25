@@ -13,7 +13,7 @@ Cuando desee llegar a una determinada ciudad, deberá desplazarse en el mapa has
 Es la base del juego, y cada una de las interacciones del jugador a lo largo del guión, tienen un impacto directo en ello. 
 El exceso de recursos, ya sea producidos (Renina) o en un futuro, obtenidos a través de combinar elementos (Angiotensina I con ECA para obtener Angiotensina II), generarán un aumento de la presión del sistema, generando crisis hipertensivas, que harán que el jugador realice los procesos necesarios para recuperar la estabilidad.
 
-# Avatar
+- Avatar
 
 ![](https://user-images.githubusercontent.com/61906083/100172617-027d4380-2ec9-11eb-9572-81ae638aaf6d.JPG)
 ![](https://user-images.githubusercontent.com/61906083/100172528-d95cb300-2ec8-11eb-9fec-bd017b0ebf48.JPG)
