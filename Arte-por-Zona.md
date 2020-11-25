@@ -78,6 +78,15 @@ El contenido hace referencia a la barra que rellenará el marco contenedor. Ser�
 
 - Ciudad del Hígado (ART_02_Ambiental_Hígado_Background) será la representación de la ciudad del hígado donde tiene lugar la unión 
 
+## UI
+
+- Contador de Recursos (ART_03_Minijuego_01_CuadroTxt_01) indicará cuántos recursos ha obtenido el jugador durante el minijuego.
+- Felicitación completar minijuego (ART_03_Minijuego_01_CuadroTxt_02) avisará al jugador de que ha completado el minijuego exitosamente.
+- Botón "Pescar" (ART_03_Minijuego_01_Botón_01) será utilizado por el jugador para interactuar en el minijuego y recoger los recursos.
+- Botón "Play" (ART_03_EnJuego_Botón_05) permitirá al jugador reanudar la partida en caso de que haya sido pausada.
+- Botón "Pause" (ART_03_EnJuego_Botón_06) permitirá al jugador pausar la partida en caso de que así lo desee.
+
+
 
 
 
