@@ -10,6 +10,8 @@ Varía su expresión y movimientos en función de la situación en la que se enc
 * Alegre con presión adecuada: Sonríe con las cejas alzadas y los ojos bastantes abiertos, ojos un poco brillante.
 * Perdido con presión adecuada: Con la boca entreabierta, los ojos se mueven periódicamente entre mirar al jugador, y algún punto de la pantalla. Una ceja arqueada, con expresión interrogativa. 
 
+![](![IMG_3319](https://user-images.githubusercontent.com/61906083/100172528-d95cb300-2ec8-11eb-9fec-bd017b0ebf48.JPG))
+
 # Cerebro: Círculo Polar Encefálico
 
 Se trata de una montaña gris claro, el agua del río que llega hasta ella sube por su lateral izquierdo gracias a dos norias movidas por máquinas de vapor a los lagos. Cuando llega arriba se mete en su interior y sale por el lateral contrario, cayendo con fuerza en dirección sur. 
