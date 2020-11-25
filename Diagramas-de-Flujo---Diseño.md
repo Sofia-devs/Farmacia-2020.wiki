@@ -6,14 +6,16 @@ Ajustes: Abrirá una nueva pantalla que permitirá ajustar el volumen del juego.
 Jugar: Iniciará la aplicación y comenzará a jugar. 
 Cerrar: Cerrará la aplicación y el juego se detendrá. 
 
-Diagrama:[DIS_02_Diagrama_01](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
+Diagrama:
+[DIS_02_Diagrama_01](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
 
 
 # Jugar
 
 El sistema detectará si se ha terminado de jugar el tutorial. En caso de que no se haya terminado, se iniciará el tutorial; si por el contrario, el tutorial ya se ha terminado en una partida previa, se iniciará la partida siguiendo el Game Loop Principal.
 
-Diagrama:[DIS_02_Diagrama_02](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
+Diagrama:
+[DIS_02_Diagrama_02](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
 
 # Tutorial
 
@@ -30,7 +32,8 @@ Diagrama:
 [DIS_02_Diagrama_03](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG): Para acceder al diseño Macro del Tutorial  
 [DIS_02_Diagrama_04](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG): Para acceder al diseño Micro del Tutorial
 
-Scripts: (PRO_01_Tutorial_MecánicaEstabilizarProd, PRO_01_Tutorial_CuadroProducción, PRO_01_Tutorial_SistemaAyuda)
+Scripts:
+(PRO_01_Tutorial_MecánicaEstabilizarProd, PRO_01_Tutorial_CuadroProducción, PRO_01_Tutorial_SistemaAyuda)
 
 
 # Game Loop Principal
@@ -41,8 +44,9 @@ La segunda es la obtención de más recursos porque en ese momento no los posee.
 
 Tras estas dos posibles acciones, el sistema tendrá en cuenta si se ha excedido en la obtención de dichos recursos. Si se ha excedido, esto provocará una crisis del sistema que deberá solucionar volviendo a realizar el game loop principal desde el punto correspondiente para resolverla. 
 
-Diagrama, Assets y Programación necesarios:
+Diagrama:
 [DIS_02_Diagrama_05](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
+
 
 # Sistema de Ayuda
 
@@ -61,8 +65,11 @@ En un segundo caso, conseguirá la cantidad necesaria de renina, y excederse, lo
 
 En cualquiera de esos casos, deberá enviar la cantidad correcta de renina a la siguiente ubicación, pulsando en el botón de "Send To", y elegirá el destino al que enviarlo. 
 
-Diagrama, Assets y Programación necesarios:
+Diagrama:
 [DIS_02_Diagrama_07](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
+
+Scripts:
+(PRO_01_Renina_ContadorReninaProducida, PRO_01_CrisisHipertensiva_AumentoVelocidadRíos)
 
 # Minijuego Angiotensina I
 
