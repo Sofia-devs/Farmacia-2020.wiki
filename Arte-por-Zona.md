@@ -49,6 +49,10 @@ El contenido hace referencia a la barra que rellenará el marco contenedor. Ser�
 - Botón "Play" (ART_03_EnJuego_Botón_05) permitirá al jugador reanudar la partida en caso de que haya sido pausada.
 - Botón "Pause" (ART_03_EnJuego_Botón_06) permitirá al jugador pausar la partida en caso de que así lo desee.
 
+Concepto de Interfaz para el Tutorial:
+[UI Concept](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
+
+
 # Sistema de Ayuda
 
 ## UI
