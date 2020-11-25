@@ -1,5 +1,8 @@
 # Avatar
 
+![](https://user-images.githubusercontent.com/61906083/100172617-027d4380-2ec9-11eb-9572-81ae638aaf6d.JPG)
+![](https://user-images.githubusercontent.com/61906083/100172528-d95cb300-2ec8-11eb-9fec-bd017b0ebf48.JPG)
+
 Varía su expresión y movimientos en función de la situación en la que se encuentre el sistema.
 
 * Presión muy baja: Con la cara azulada, sus cejas decaen por el cansancio, su mirada apunta al suelo con expresión de agotamiento.
@@ -7,9 +10,6 @@ Varía su expresión y movimientos en función de la situación en la que se enc
 * Game over: Con los ojos cerrados tendrá la boca entreabierta, cabeza ladeada y con humo saliendo de su cabeza.
 * Alegre con presión adecuada: Sonríe con las cejas alzadas y los ojos bastantes abiertos, ojos un poco brillante.
 * Perdido con presión adecuada: Con la boca entreabierta, los ojos se mueven periódicamente entre mirar al jugador, y algún punto de la pantalla. Una ceja arqueada, con expresión interrogativa. 
-
-![](https://user-images.githubusercontent.com/61906083/100172617-027d4380-2ec9-11eb-9572-81ae638aaf6d.JPG)
-![](https://user-images.githubusercontent.com/61906083/100172528-d95cb300-2ec8-11eb-9fec-bd017b0ebf48.JPG)
 
 ![](https://user-images.githubusercontent.com/61906083/100172618-0315da00-2ec9-11eb-99e8-c387749ed3e0.jpg)
 
