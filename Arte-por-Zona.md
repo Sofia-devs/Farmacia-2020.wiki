@@ -57,7 +57,9 @@ El contenido hace referencia a la barra que rellenará el marco contenedor. Ser�
 
 # Renina
 
+## Personajes
 
+- Avatar Preocupado (ART_01_Avatar_Preocupado_Frame_01) el avatar se mostrará preocupado cuando se produzca una crisis hipertensiva, para ofrecer feedback al jugador de que existe un problema.
 
 # Minijuego Angiotensina I
 
