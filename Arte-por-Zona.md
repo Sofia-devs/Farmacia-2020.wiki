@@ -71,7 +71,13 @@ El contenido hace referencia a la barra que rellenará el marco contenedor. Ser�
 ### Assets
 
 - Angiotensinógeno (ART_02_Assets_Angiotensinógeno) será la representación del recurso que el jugador debe intentar obtener. Su forma estará basada en las referencias anatómicas proporcionadas.
-- Angiotensina I (ART_02_Assets_Hígado_Angiotensina I) será la representación del recurso resultante de combinar la Renina y el Angiotensinógeno
+- Angiotensina I (ART_02_Assets_Hígado_Angiotensina I) será la representación del recurso resultante de combinar la Renina y el Angiotensinógeno.
+- Otro Recurso 1 (ART_02_Assets_Hígado_OtroRecurso_01) representará uno de los recursos que el jugador debe evitar recoger durante el minijuego.
+- Otro Recurso 2 (ART_02_Assets_Hígado_OtroRecurso_02) representará otro de los recursos que el jugador debe evitar recoger durante el minijuego.
+
+### Ambiental 
+
+- Ciudad del Hígado (ART_02_Ambiental_Hígado_Background) será la representación de la ciudad del hígado donde tiene lugar la unión 
 
 
 
