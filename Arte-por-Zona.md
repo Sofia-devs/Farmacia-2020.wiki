@@ -55,7 +55,7 @@ El contenido hace referencia a la barra que rellenará el marco contenedor. Ser�
 
 ## UI
 
-- Bocadillo de diálogo (Consultar Arte Interfaz)
+- Fondo Cuadro de Diálogo 
 
 
 
