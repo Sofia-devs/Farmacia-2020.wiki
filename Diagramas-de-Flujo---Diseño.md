@@ -30,7 +30,7 @@ Diagrama:
 [DIS_02_Diagrama_03](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG): Para acceder al diseño Macro del Tutorial  
 [DIS_02_Diagrama_04](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG): Para acceder al diseño Micro del Tutorial
 
-Scripts:(PRO_01_Tutorial_MecánicaEstabilizarProd, PRO_01_Tutorial_CuadroProducción, PRO_01_Tutorial_SistemaAyuda)
+Scripts: (PRO_01_Tutorial_MecánicaEstabilizarProd, PRO_01_Tutorial_CuadroProducción, PRO_01_Tutorial_SistemaAyuda)
 
 
 # Game Loop Principal
