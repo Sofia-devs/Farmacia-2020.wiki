@@ -60,6 +60,19 @@ El contenido hace referencia a la barra que rellenará el marco contenedor. Ser�
 
 # Minijuego Angiotensina I
 
+## Personajes
+
+- Animación Idle Pescador (ART_01_Hígado_Pescador_Idle_Frame_01,ART_01_Hígado_Pescador_Idle_Frame_02) sencilla animación para dotar de vida al personaje mientras no reciba ninguna instrucción por parte del jugador. 
+- Animación Pescar Pescador (ART_01_Hígado_Pescador_Pescar_Frame_01, ART_01_Hígado_Pescador_Pescar_Frame_01) animación que representará cómo el pescador recoge la caña con fuerza, y pasando por encima de su cabeza, deja caer el recurso obtenido en una cesta.
+- Animación Aturdido Pescador (ART_01_Hígado_Pescador_Aturdido_Frame_01, ART_01_Hígado_Pescador_Aturdido_Frame_02) animación que representará cómo el pescador ha recogido un recurso erróneo. Agitará los brazos brevemente con frustración y volverá a su posición.
+
+## Escenográfico
+
+### Assets
+
+- Angiotensinógeno (ART_02_Assets_Angiotensinógeno) será la representación del recurso que el jugador debe intentar obtener. Su forma estará basada en las referencias anatómicas proporcionadas.
+- Angiotensina I (ART_02_Assets_Hígado_Angiotensina I) será la representación del recurso resultante de combinar la Renina y el Angiotensinógeno
+
 
 
 
