@@ -31,11 +31,11 @@ Sus habitantes son mercaderes panzudos y atléticos jóvenes montacargas, visten
 
 Ambas regiones del bosque están recorridas por afluentes del río, son frondosos, verde intenso y recuerdan al amazonas. Al hacer zoom in en cada uno vemos a sus diferentes pueblos: 
 
-*## Izquierdo: 
+*##  Izquierdo: 
 
 Está poblado por una tribu aborígen, respetan al bosque y son reacios a comerciar, pero leales tras entablar amistad. Son expertos en los elementos de la naturaleza, su especialidad es la hechicería y la obtención y elaboración de sustancias y pociones, respectivamente. Viven en su pequeña aldea de casas colgantes de los árboles más altos. Visten atuendos de cuero al estilo de los indios del lejano oeste, pero con abundancia de pieles animales. 
 
-*## Derecho: 
+*##  Derecho: 
 
 Está poblado por una aldea de leñadores y carpinteros, robustos y pelirrojos. Son cabezotas pero nobles, estrictos en cuanto a las cantidades de obtención para preservar el bosque, no dejan que nadie maltrate al medio y respetan el territorio de los aborígenes, antaño enfrentados. El único claro de su territorio es el en el que viven. Visten pantalones de trabajo y camisas con tirantes.
 
