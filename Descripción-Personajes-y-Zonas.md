@@ -5,11 +5,11 @@
 
 Varía su expresión y movimientos en función de la situación en la que se encuentre el sistema.
 
-* Presión muy baja: Con la cara azulada, sus cejas decaen por el cansancio, su mirada apunta al suelo con expresión de agotamiento.
-* Presión muy alta: Con la cara enrojecida muestra una expresión angustiada (similar al agotamiento por calor), unas gotas de sudor caen por su cara.
-* Game over: Con los ojos cerrados tendrá la boca entreabierta, cabeza ladeada y con humo saliendo de su cabeza.
-* Alegre con presión adecuada: Sonríe con las cejas alzadas y los ojos bastantes abiertos, ojos un poco brillante.
-* Perdido con presión adecuada: Con la boca entreabierta, los ojos se mueven periódicamente entre mirar al jugador, y algún punto de la pantalla. Una ceja arqueada, con expresión interrogativa. 
+* Si la presión está muy baja: Con la cara azulada, sus cejas decaen por el cansancio, su mirada apunta al suelo con expresión de agotamiento.
+* Si la presión está muy alta: Con la cara enrojecida muestra una expresión angustiada (similar al agotamiento por calor), unas gotas de sudor caen por su cara.
+* Con presión adecuada: Alegre, sonríe con las cejas alzadas y los ojos bastantes abiertos, un poco brillante.
+* Con presión adecuada, pero el jugador inactivo: Con la boca entreabierta, los ojos se mueven periódicamente entre mirar al jugador, y algún punto de la pantalla. Una ceja arqueada, con expresión interrogativa. 
+* En caso de perder la partida (Game over): Con los ojos cerrados tendrá la boca entreabierta, cabeza ladeada y con humo saliendo de su cabeza.
 
 
 ![](https://user-images.githubusercontent.com/61906083/100172618-0315da00-2ec9-11eb-99e8-c387749ed3e0.jpg)
