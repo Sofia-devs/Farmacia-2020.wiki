@@ -59,7 +59,16 @@ El contenido hace referencia a la barra que rellenará el marco contenedor. Ser�
 
 ## Personajes
 
-- Avatar Preocupado (ART_01_Avatar_Preocupado_Frame_01) el avatar se mostrará preocupado cuando se produzca una crisis hipertensiva, para ofrecer feedback al jugador de que existe un problema.
+- Avatar Preocupado (ART_01_Avatar_Preocupado_Frame_01, ART_01_Avatar_Preocupado_Frame_02) el avatar se mostrará preocupado cuando se produzca una crisis hipertensiva, para ofrecer feedback al jugador de que existe un problema.
+- Personaje Productor de Renina Agobiado (ART_01_SeñorProdRenina_Agobiado_Frame_01, ART_01_SeñorProdRenina_Agobiado_Frame_02) otra forma más de ofrecer feedback al jugador de que existe un problema. El trabajador estará angustiado mientras trabaja, y lo hará más rápido de lo normal.
+
+## Escenográfico
+
+### Ambiental
+
+Filtro de Alerta de los Riñones (ART_02_Ambiental_Riñones_Background_FiltroAlerta_01) se trata de una forma de ofrecer feedback al jugador de que existe un problema. Consiste en un filtro de color rojo que se aplicará al color base de Valle Riñones, alertándole de un problema. 
+
+
 
 # Minijuego Angiotensina I
 
