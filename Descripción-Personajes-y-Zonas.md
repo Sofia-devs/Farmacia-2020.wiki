@@ -16,28 +16,28 @@ Varía su expresión y movimientos en función de la situación en la que se enc
 
 # Cerebro: Círculo Polar Encefálico
 
-Se trata de una montaña gris claro, el agua del río que llega hasta ella sube por su lateral izquierdo gracias a dos norias movidas por máquinas de vapor a los lagos. Cuando llega arriba se mete en su interior y sale por el lateral contrario, cayendo con fuerza en dirección sur. 
+Se trata de una cordillera montañosa en la que predominan los tonos grisáceos y claros. El agua del río que llega hasta ella sube por su lateral izquierdo gracias a dos norias movidas por máquinas de vapor a los lados. Cuando llega arriba se mete en su interior y sale por el lateral contrario, cayendo con fuerza en dirección sur. 
 
-Al hacer _zoom in_ se ve una caseta solitaria, la hipófisis, en la que se puede hacer otro _zoom in_ para ver una pequeña cueva con un minero ermitaño extrayendo minerales que enviará una pequeña cápsula de ADH si le envían angiotensina ii. Además, hay una fortificación en la que se activa la actividad simpática, que consiste en, a cambio de angiotensina ii, desplegar un pararrayos en la cima de la montaña para recibir electricidad y transmitirla por el río.
+Al hacer _zoom in_ en esta zona se puede divisar una caseta solitaria que funciona como refugio, la hipófisis. Al lado de esta se encuentra una pequeña cueva donde un minero ermitaño extrae minerales. Este trabajador enviará una pequeña cápsula de ADH si recibe previamente angiotensina ii. Además, hay una fortificación en la que se activa la actividad simpática, que consiste en, a cambio de angiotensina ii, desplegar un pararrayos en la cima de la montaña para recibir electricidad y redirigirla.
 
-El minero es bajito, barbudo, con sombrero, pico y ropa de tirantes, típico busca oro del oeste. Los habitantes de la cabaña grande son científicos, con grandes lentes y batas naranjas acolchadas para el frío, lo que hace que parezcan regordetes.
+El minero es bajito, barbudo, con sombrero, pico y ropa de tirantes. Los habitantes de la cabaña grande son científicos, con grandes lentes y batas naranjas acolchadas para el frío, lo que hace que parezcan corpulentos.
 
 # Corazón: Capital
 
-Es una gran ciudad fortificada llena de centrales industriales, con varias chimeneas, que es atravesada por el río en sus cuatro divisiones. El río entra por las zonas del norte, pasan a sus zonas sur respectivamente y salen de nuevo hacia el norte por la calle principal. 
+Es una gran ciudad fortificada llena de centrales industriales, con sus respectivas chimeneas, que es atravesada por un río en sus cuatro divisiones. El río entra por las zonas del norte, pasa a sus zonas sur respectivamente y sale de nuevo hacia el norte por la calle principal. 
 
-Al hacer _zoom in_ se diferencian los 4 sectores de la ciudad y el río cruzándolos. A sus orillas hay varios barcos amarrados haciendo comercio y, si se produce una hipertrofia cardíaca, es debido al exceso de angiotensina ii, representada a través de la cantidad de barcos amarrados que disminuyen la fuerza con la que sale el río de la ciudad.
+Al hacer _zoom in_ se diferencian los 4 sectores de la ciudad y el río cruzándolos. A sus orillas hay varios barcos amarrados comerciando. Si se produce hipertrofia cardíaca -debido a un exceso de angiotensina ii-, representada a través de la cantidad de barcos amarrados, se reduce la fuerza con la que sale el río de la ciudad.
 
-Sus habitantes son mercaderes panzudos y atléticos jóvenes montacargas, visten ropas típicas de la revolución industrial, atuendos sencillos y cortos de cuero y lino. Al ser la capital, es el centro de actividad del mundo, el lugar más ajetreado.
+Sus habitantes son mercaderes panzudos y atléticos jóvenes montacargas. Visten ropas típicas de la revolución industrial, atuendos sencillos y cortos de cuero y lino. Al ser la capital, es el centro de actividad del mundo, el lugar más ajetreado.
  
 
 # Pulmones: Bosques 
 
-Ambas regiones del bosque están recorridas por afluentes del río, son frondosos, verde intenso y recuerdan al amazonas. Al hacer zoom in en cada uno vemos a sus diferentes pueblos: 
+Ambas regiones del bosque están recorridas por afluentes del río, son frondosas, verde intenso y recuerdan al Amazonas. Al hacer _zoom in_ en cada uno vemos sus diferentes pueblos: 
 
 * ##  Izquierdo: 
 
-Está poblado por una tribu aborígen, respetan al bosque y son reacios a comerciar, pero leales tras entablar amistad. Son expertos en los elementos de la naturaleza, su especialidad es la hechicería y la obtención y elaboración de sustancias y pociones, respectivamente. Viven en su pequeña aldea de casas colgantes de los árboles más altos. Visten atuendos de cuero al estilo de los indios del lejano oeste, pero con abundancia de pieles animales. 
+Está poblado por una tribu aborigen, cuyos miembros respetan al bosque y son reacios a comerciar. Son grandes conocedores de los elementos de la naturaleza, su especialidad es la obtención y elaboración de sustancias y pociones. Viven en su pequeña aldea de casas colgantes, construidas en los árboles más altos. Elaboran sus vestimentas a partir de elementos de su entorno. 
 
 * ##  Derecho: 
 
