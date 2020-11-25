@@ -59,6 +59,6 @@ Con el agua que llega desde el lago hay una basta extensión de campos de cultiv
 
 ![](https://user-images.githubusercontent.com/61906083/100172619-03ae7080-2ec9-11eb-90fa-827baf7f5f28.jpg)
 
-Territorio compuesto por dos grandes montañas que encierran un profundo valle. En su entrada tienen un trasvase del río que ayuda a que el agua entre en el valle y después regrese a este. Sus habitantes la usan para mover los mecanismos hidráulicos de las minas de ambas montañas. La vida en el poblado gira en torno a la minería y los productos que pueden forjar con los minerales obtenidos. El agua usada para mover los mecanismos se ensucia, y para no contaminar el río, la llevan a una pequeña balsa (vejiga) donde se concentran las impurezas. Los habitantes visten ropas de trabajo oscurecidas por su labor en la mina. 
+Territorio compuesto por dos grandes montañas que encierran un profundo valle. En su entrada tienen un trasvase del río que ayuda a que el agua entre en el valle y después regrese a este. Sus habitantes la usan para mover los mecanismos hidráulicos de las minas de ambas montañas. La vida en el poblado gira en torno a la minería y los productos que pueden forjar con los minerales obtenidos. El agua usada para mover los mecanismos se ensucia, y para no contaminar el río, la llevan a una pequeña balsa (vejiga) donde se filtran las impurezas. Los habitantes visten ropas de trabajo oscurecidas por su labor en la mina. 
 
 ![](https://user-images.githubusercontent.com/61906083/100172621-03ae7080-2ec9-11eb-90fe-bc8fbf9845cc.JPG)
