@@ -11,6 +11,7 @@ Varía su expresión y movimientos en función de la situación en la que se enc
 * Alegre con presión adecuada: Sonríe con las cejas alzadas y los ojos bastantes abiertos, ojos un poco brillante.
 * Perdido con presión adecuada: Con la boca entreabierta, los ojos se mueven periódicamente entre mirar al jugador, y algún punto de la pantalla. Una ceja arqueada, con expresión interrogativa. 
 
+
 ![](https://user-images.githubusercontent.com/61906083/100172618-0315da00-2ec9-11eb-99e8-c387749ed3e0.jpg)
 
 # Cerebro: Círculo Polar Encefálico
