@@ -59,8 +59,7 @@ Diagrama:
 
 Cuando el sistema no detecte ninguna interacción del jugador con el propio videojuego, el avatar, pasará al modo sistema de ayuda, en el cual a través tanto de un cuadro de diálogo como un cambio de expresión, recordará al jugador qué está ocurriendo en el mapa, qué misión estaba llevando a cabo o qué problemas están teniendo lugar.
 
-Diagrama, Assets y Programación necesarios:
-[DIS_02_Diagrama_06](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
+Diagrama: [DIS_02_Diagrama_06](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
 
 # Aumento de Renina
 Mecánica mostrada en el tutorial, en la que se basa el flujo del guión propuesto para el proyecto. 
