@@ -1,19 +1,3 @@
-# Avatar
-
-![](https://user-images.githubusercontent.com/61906083/100172617-027d4380-2ec9-11eb-9572-81ae638aaf6d.JPG)
-![](https://user-images.githubusercontent.com/61906083/100172528-d95cb300-2ec8-11eb-9fec-bd017b0ebf48.JPG)
-
-Varía su expresión y movimientos en función de la situación en la que se encuentre el sistema.
-
-* Si la presión está muy baja: Con la cara azulada, sus cejas decaen por el cansancio, su mirada apunta al suelo con expresión de agotamiento.
-* Si la presión está muy alta: Con la cara enrojecida muestra una expresión angustiada (similar al agotamiento por calor), unas gotas de sudor caen por su cara.
-* Con presión adecuada: Alegre, sonríe con las cejas alzadas y los ojos bastantes abiertos, un poco brillante.
-* Con presión adecuada, pero el jugador inactivo: Con la boca entreabierta, los ojos se mueven periódicamente entre mirar al jugador, y algún punto de la pantalla. Una ceja arqueada, con expresión interrogativa. 
-* En caso de perder la partida (Game over): Con los ojos cerrados tendrá la boca entreabierta, cabeza ladeada y con humo saliendo de su cabeza.
-
-
-![](https://user-images.githubusercontent.com/61906083/100172618-0315da00-2ec9-11eb-99e8-c387749ed3e0.jpg)
-
 # Cerebro: Círculo Polar Encefálico
 
 Se trata de una cordillera montañosa en la que predominan los tonos grisáceos y claros. El agua del río que llega hasta ella sube por su lateral izquierdo gracias a dos norias movidas por máquinas de vapor a los lados. Cuando llega arriba se mete en su interior y sale por el lateral contrario, cayendo con fuerza en dirección sur. 
