@@ -21,10 +21,6 @@ Formato: Distribución digital
 
 Controles: Ratón, teclado
 
-Renal Conqueror es un juego de gestión de recursos en el que el jugador tendrá que mantener la presión del río del que se sustenta la sociedad.  
-Podrá producir y redistribuir los recursos de los que disponga para llegar a nuevas ciudades, donde a través de sencillos minijuegos, se representarán las acciones que biológicamente suceden a lo largo del proceso de control de la presión arterial.   
-Si el jugador se excede en la obtención de algunos de los recursos, es posible que esto genere un desequilibrio en el sistema y deberá hallar el punto del ciclo en el que se encuentra para resolverlo de la manera oportuna.
-
-
- 
-empleando el sistema de trueque para producir y pagar en las ciudades, a las que se lleva en barco por el propio río, para aumentar y disminuir su caudal y alcanzar un equilibrio, evitando las consecuencias que tiene no hacerlo, como los excesos, saturación de las ciudades y pérdida de presión en el río.
+_Renal Conqueror_ es un juego de gestión de recursos que se desarrolla en una sociedad industrial ficticia, donde los territorios están todos comunicados por ríos, generando un sistema complejo en constante equilibrio. 
+El objetivo del jugador será controlar la producción y redistribución de los recursos de cada zona, para favorecer el equilibrio de ese mundo, manteniendo la presión del río en un rango seguro. Para conseguirlo, el usuario tendrá acceso a minijuegos a través de los cuales sustentar sus necesidades. En ellos se representarán las acciones que biológicamente suceden a lo largo del proceso de control de la presión arterial.
+Los frecuentes desequilibrios del sistema serán el principal enemigo de nuestro héroe, que estará acompañado por un pequeño amigo con el que afrontar las dificultades futuras.
