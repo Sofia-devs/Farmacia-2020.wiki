@@ -22,8 +22,7 @@
 
 - Animación Avatar Hablando (ART_01_Avatar_Hablando_Frame_01, ART_01_Avatar_Hablando_Frame_02) una sencilla animación de escasos frames con la que se acompañará a los cuadros de diálogo que aparezcan en pantalla.
 - Animación Avatar Feliz (ART_01_Avatar_Feliz_Frame_01, ART_01_Avatar_Feliz_Frame_02) una sencilla animación de escasos frames, que ayudará a proporcionar feedback al jugador cuando complete una misión. 
-- Animación Personaje Productor de Renina Trabajando (ART_01_PersonajeProdRenina_Trabajando_Frame_0
-![](file:///C:/Users/sofia/Downloads/mapa%20concept.jpg)1, ART_01_PersonajeProdRenina_Trabajando_Frame_02) una animación para dotar de vida al personaje, en la que se le muestre trabajando, ayudando al jugador a concebir el concepto de aumentar la producción de la Renina cuando los frames de esta animación se sucedan más rápido.
+- Animación Personaje Productor de Renina Trabajando (ART_01_PersonajeProdRenina_Trabajando_Frame_01, ART_01_PersonajeProdRenina_Trabajando_Frame_02) una animación para dotar de vida al personaje, en la que se le muestre trabajando, ayudando al jugador a concebir el concepto de aumentar la producción de la Renina cuando los frames de esta animación se sucedan más rápido.
 
 ## Escenográfico
 
