@@ -9,6 +9,10 @@ Cerrar: Cerrará la aplicación y el juego se detendrá.
 Diagrama:
 [DIS_02_Diagrama_01](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
 
+Interfaz:
+[UI_Inicio](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
+[UI_Ajustes](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
+
 
 # Jugar
 
@@ -34,6 +38,9 @@ Diagrama:
 
 Scripts:
 (PRO_01_Tutorial_MecánicaEstabilizarProd, PRO_01_Tutorial_CuadroProducción, PRO_01_Tutorial_SistemaAyuda)
+
+Interfaz:
+[UI_Tutorial](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG) 
 
 
 # Game Loop Principal
@@ -86,6 +93,8 @@ Cuando obtenga la cantidad de Angiotensinógeno necesaria, habrá ganado el mini
 Scripts:   
 (PRO_01_Minijuego_01_ApariciónRecursos, PRO_01_Minijuego_01_ContadorRecursos, PRO_01_Minijuego_01_RecogerRecursos, PRO_01_Minijuego_01_RecursoErróneo)
 
+Interfaz:
+[UI_Minijuego](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
 
 
 
