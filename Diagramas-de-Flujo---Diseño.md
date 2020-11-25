@@ -62,7 +62,7 @@ En cualquiera de esos casos, deberá enviar la cantidad correcta de renina a la 
 Diagrama, Assets y Programación necesarios:
 [DIS_02_Diagrama_07](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
 
-# Angiotensina I
+# Minijuego Angiotensina I
 
 Para obtener la Angiotensina I, el jugador deberá superar un breve minijuego, que representará la búsqueda del Angiotensinógeno, y su captura, para unirlo a la renina y así obtener Angiotensina I. 
 
