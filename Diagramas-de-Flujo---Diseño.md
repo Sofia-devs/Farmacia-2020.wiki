@@ -1,4 +1,4 @@
-# Inicio. 
+# Inicio 
 
 El jugador iniciará la aplicación y tendrá la opción de acceder a diferentes botones: Ajustes - Jugar - Cerrar.
 
