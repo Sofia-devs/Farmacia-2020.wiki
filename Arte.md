@@ -20,7 +20,7 @@
 
 ### Avatar
 
-- Animación Estado_01 (ART_01_Avatar_Feliz_Frame_01, ART_01_Avatar_Feliz_Frame_02) una sencilla animación de escasos frames, que ayudará a proporcionar feedback al jugador cuando complete una misión. 
+- Animación [Estado_01](https://github.com/Sofia-devs/Farmacia-2020/wiki/Mec%C3%A1nicas#presi%C3%B3n-del-sistema) (ART_01_Avatar_Feliz_Frame_01, ART_01_Avatar_Feliz_Frame_02) una sencilla animación de escasos frames, que ayudará a proporcionar feedback al jugador cuando complete una misión. 
 - Animación Personaje Productor de Renina Trabajando (ART_01_PersonajeProdRenina_Trabajando_Frame_01, ART_01_PersonajeProdRenina_Trabajando_Frame_02) una animación para dotar de vida al personaje, en la que se le muestre trabajando, ayudando al jugador a concebir el concepto de aumentar la producción de la Renina cuando los frames de esta animación se sucedan más rápido.
 
 ## Escenográfico
