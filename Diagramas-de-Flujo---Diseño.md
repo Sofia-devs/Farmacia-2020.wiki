@@ -3,7 +3,7 @@
 El jugador iniciará la aplicación y tendrá la opción de acceder a diferentes botones: Ajustes - Jugar - Cerrar.
 
 "Play" ([ART_03_Inicio_Botón_01](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte#inicio)): Iniciará la aplicación y comenzará a jugar.  
-"Settings" [ART_03_Inicio_Botón_02](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte#inicio)): Abrirá una nueva pantalla que permitirá ajustar el volumen del juego.  
+"Settings" ([ART_03_Inicio_Botón_02](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte#inicio)): Abrirá una nueva pantalla que permitirá ajustar el volumen del juego.  
 "Close" ([ART_03_Inicio_Botón_03](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte#inicio)): Cerrará la aplicación y el juego se detendrá.
 
 Diagrama de flujo: [DIS_02_Diagrama_01](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
