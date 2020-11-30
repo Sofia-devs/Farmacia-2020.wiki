@@ -20,7 +20,7 @@ El exceso de recursos, ya sea producidos (Renina) o en un futuro, obtenidos a tr
 
 Varía su expresión y movimientos en función de la situación en la que se encuentre el sistema.
 
-* Con presión adecuada (Estado_01): Alegre, sonríe con las cejas alzadas y los ojos bastantes abiertos, un poco brillante.
+* Con presión adecuada ([Estado_01](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte#tutorial)): Alegre, sonríe con las cejas alzadas y los ojos bastantes abiertos, un poco brillante.
 * Si la presión está muy baja (): Con la cara azulada, sus cejas decaen por el cansancio, su mirada apunta al suelo con expresión de agotamiento.
 * Si la presión está muy alta: Con la cara enrojecida muestra una expresión angustiada (similar al agotamiento por calor), unas gotas de sudor caen por su cara.
 * Con presión adecuada, pero el jugador inactivo: Con la boca entreabierta, los ojos se mueven periódicamente entre mirar al jugador, y algún punto de la pantalla. Una ceja arqueada, con expresión interrogativa. 
