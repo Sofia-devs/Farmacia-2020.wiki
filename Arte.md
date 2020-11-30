@@ -62,6 +62,7 @@ Concepto de Interfaz para el Tutorial:
 ## UI
 
 - Fondo Cuadro de Diálogo (ART_03_Interfaz_SistemaAyuda_CuadroDiálogo_Background) será el fondo del cuadro de diálogo en el que se reproducirá el texto correspondiente.
+- Animación Avatar ([Estado_04](https://github.com/Sofia-devs/Farmacia-2020/wiki/Mec%C3%A1nicas#presi%C3%B3n-del-sistema)) proporcionará feedback al jugador en caso de inactividad, a modo de recordatorio.
 
 # Renina
 
