@@ -24,7 +24,7 @@
 
 ### Productor Renina
 
-- Animación (ART_01_PersonajeProdRenina_Trabajando_Frame_01, ART_01_PersonajeProdRenina_Trabajando_Frame_02) una animación para dotar de vida al personaje, en la que se le muestre trabajando, ayudando al jugador a concebir el concepto de aumentar la producción de la Renina cuando los frames de esta animación se sucedan más rápido.
+- Animación ProductorRenina_Estado_01 (ART_01_PersonajeProdRenina_Trabajando_Frame_01, ART_01_PersonajeProdRenina_Trabajando_Frame_02) una animación para dotar de vida al personaje, en la que se le muestre trabajando, ayudando al jugador a concebir el concepto de aumentar la producción de la Renina cuando los frames de esta animación se sucedan más rápido.
 
 ## Escenográfico
 
