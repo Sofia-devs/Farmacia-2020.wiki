@@ -75,7 +75,7 @@ Concepto de Interfaz para el Tutorial:
 
 ### Avatar
 
-- Avatar Preocupado [Estado_02](https://github.com/Sofia-devs/Farmacia-2020/wiki/Mec%C3%A1nicas#presi%C3%B3n-del-sistema)(ART_01_Avatar_Preocupado_Frame_01, ART_01_Avatar_Preocupado_Frame_02) el avatar se mostrará preocupado cuando se produzca una crisis hipertensiva, para ofrecer feedback al jugador de que existe un problema.
+- Avatar Preocupado [Estado_02](https://github.com/Sofia-devs/Farmacia-2020/wiki/Mec%C3%A1nicas#presi%C3%B3n-del-sistema) (ART_01_Avatar_Preocupado_Frame_01, ART_01_Avatar_Preocupado_Frame_02) el avatar se mostrará preocupado cuando se produzca una crisis hipertensiva, para ofrecer feedback al jugador de que existe un problema.
 
 ### Productor Renina
 
