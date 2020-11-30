@@ -59,16 +59,26 @@ Concepto de Interfaz para el Tutorial:
 
 # Sistema de Ayuda
 
+## Personajes
+
+### Avatar
+
+- Animación Avatar [Estado_04](https://github.com/Sofia-devs/Farmacia-2020/wiki/Mec%C3%A1nicas#presi%C3%B3n-del-sistema) (ART_01_Avatar_Aburrido_Frame_01, ART_01_Avatar_Aburrido_Frame_02) proporcionará feedback al jugador en caso de inactividad, a modo de recordatorio.
+
 ## UI
 
 - Fondo Cuadro de Diálogo (ART_03_Interfaz_SistemaAyuda_CuadroDiálogo_Background) será el fondo del cuadro de diálogo en el que se reproducirá el texto correspondiente.
-- Animación Avatar [Estado_04](https://github.com/Sofia-devs/Farmacia-2020/wiki/Mec%C3%A1nicas#presi%C3%B3n-del-sistema) (ART_01_Avatar_Aburrido_Frame_01, ART_01_Avatar_Aburrido_Frame_02) proporcionará feedback al jugador en caso de inactividad, a modo de recordatorio.
 
 # Renina
 
 ## Personajes
 
+### Avatar
+
 - Avatar Preocupado (ART_01_Avatar_Preocupado_Frame_01, ART_01_Avatar_Preocupado_Frame_02) el avatar se mostrará preocupado cuando se produzca una crisis hipertensiva, para ofrecer feedback al jugador de que existe un problema.
+
+### Productor Renina
+
 - Personaje Productor de Renina Agobiado (ART_01_SeñorProdRenina_Agobiado_Frame_01, ART_01_SeñorProdRenina_Agobiado_Frame_02) otra forma más de ofrecer feedback al jugador de que existe un problema. El trabajador estará angustiado mientras trabaja, y lo hará más rápido de lo normal.
 
 ## Escenográfico
@@ -82,6 +92,8 @@ Filtro de Alerta de los Riñones (ART_02_Ambiental_Riñones_Background_FiltroAle
 # Minijuego Angiotensina I
 
 ## Personajes
+
+### Pescador
 
 - Animación Idle Pescador (ART_01_Hígado_Pescador_Idle_Frame_01,ART_01_Hígado_Pescador_Idle_Frame_02) sencilla animación para dotar de vida al personaje mientras no reciba ninguna instrucción por parte del jugador. 
 - Animación Pescar Pescador (ART_01_Hígado_Pescador_Pescar_Frame_01, ART_01_Hígado_Pescador_Pescar_Frame_01) animación que representará cómo el pescador recoge la caña con fuerza, y pasando por encima de su cabeza, deja caer el recurso obtenido en una cesta.
