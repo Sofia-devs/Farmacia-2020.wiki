@@ -31,7 +31,7 @@ Varía su expresión y movimientos en función de la situación en la que se enc
 
 ### Renina
 
-El jugador deberá aumentar o disminuir la producción de este recurso, en función de lo que el sistema requiera para mantener el equilibrio, pues es el inicio de todo el proceso que permite aumentar o disminuir la presión. Consultar    
+El jugador deberá aumentar o disminuir la producción de este recurso, en función de lo que el sistema requiera para mantener el equilibrio, pues es el inicio de todo el proceso que permite aumentar o disminuir la presión. Consultar [Tutorial](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte#productor-renina)   
 También deberá encargarse de distribuirla para que no haya un excedente de este recurso y se generen desequilibrios graves, provocando una crisis hipertensiva. Consultar [Productor Renina](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte#renina)  
 
 ## Combate 
