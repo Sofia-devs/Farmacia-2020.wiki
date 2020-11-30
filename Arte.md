@@ -24,7 +24,7 @@
 
 ### Productor Renina
 
-- Animación  (ART_01_PersonajeProdRenina_Trabajando_Frame_01, ART_01_PersonajeProdRenina_Trabajando_Frame_02) una animación para dotar de vida al personaje, en la que se le muestre trabajando, ayudando al jugador a concebir el concepto de aumentar la producción de la Renina cuando los frames de esta animación se sucedan más rápido.
+- Animación (ART_01_PersonajeProdRenina_Trabajando_Frame_01, ART_01_PersonajeProdRenina_Trabajando_Frame_02) una animación para dotar de vida al personaje, en la que se le muestre trabajando, ayudando al jugador a concebir el concepto de aumentar la producción de la Renina cuando los frames de esta animación se sucedan más rápido.
 
 ## Escenográfico
 
@@ -35,7 +35,7 @@
 ### Ambiental
 
 - Mapa 
-- Ciudad Riñón (ART_02_Ambiental_Riñones_Background) Consultar [Valle Riñones](https://github.com/Sofia-devs/Farmacia-2020/wiki/Descripci%C3%B3n-Personajes-y-Zonas) 
+- Ciudad Riñón (ART_02_Ambiental_Riñones_Background) Proporcionará una vista general de la ciudad en la que mínimo, se distinguirán los elementos principales, el refugio del productor de renina.  Consultar [Valle Riñones](https://github.com/Sofia-devs/Farmacia-2020/wiki/Descripci%C3%B3n-Personajes-y-Zonas). 
 - Animación Río Fluyendo (ART_02_Ambiental_Ríos_Fluir_Frame_01, ART_02_Ambiental_Ríos_Fluir_Frame_02) es una sencilla animación que dotará de vida a los ríos, simulando que el agua fluye por ellos. 
 
 ## UI
