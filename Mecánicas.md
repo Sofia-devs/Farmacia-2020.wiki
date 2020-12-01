@@ -20,10 +20,13 @@ El exceso de recursos, ya sea producidos (Renina) o en un futuro, obtenidos a tr
 
 Varía su expresión y movimientos en función de la situación en la que se encuentre el sistema.
 
-* Con presión adecuada ([Estado_01](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte#tutorial)): Alegre, sonríe con las cejas alzadas y los ojos bastantes abiertos, un poco brillante.
-* Si la presión está muy alta ([Estado_02](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte#avatar-2)): Con la cara enrojecida muestra una expresión angustiada (similar al agotamiento por calor), unas gotas de sudor caen por su cara.
-* Si la presión está muy baja (Estado_03): Con la cara azulada, sus cejas decaen por el cansancio, su mirada apunta al suelo con expresión de agotamiento.
-* Con presión adecuada, pero el jugador inactivo (Estado_04): Con la boca entreabierta, los ojos se mueven periódicamente entre mirar al jugador, y algún punto de la pantalla. Una ceja arqueada, con expresión interrogativa. 
+* Con presión adecuada ([Estado_01](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte#tutorial)): Alegre, sonríe con las cejas alzadas y los ojos bastantes abiertos, un poco brillante.  ![Expavataramarillo](https://user-images.githubusercontent.com/61906083/100810322-88a10900-3438-11eb-9167-68c79626b545.PNG)
+* Si la presión está muy alta ([Estado_02](https://github.com/Sofia-devs/Farmacia-2020/wiki/Arte#avatar-2)): Con la cara enrojecida muestra una expresión angustiada (similar al agotamiento por calor), unas gotas de sudor caen por su cara.  
+![Expavatrojo](https://user-images.githubusercontent.com/61906083/100810331-8ccd2680-3438-11eb-8788-cca966642377.PNG)
+* Si la presión está muy baja (Estado_03): Con la cara azulada, sus cejas decaen por el cansancio, su mirada apunta al suelo con expresión de agotamiento.  
+![Expavatarazul](https://user-images.githubusercontent.com/61906083/100810325-89d23600-3438-11eb-822b-490b6a0b6b63.PNG)
+* Con presión adecuada, pero el jugador inactivo (Estado_04): Con la boca entreabierta, los ojos se mueven periódicamente entre mirar al jugador, y algún punto de la pantalla. Una ceja arqueada, con expresión interrogativa.  
+![Expavatarverde](https://user-images.githubusercontent.com/61906083/100810328-8b9bf980-3438-11eb-8afc-e3f1e2f04051.PNG)
 * En caso de perder la partida (Estado_05): Con los ojos cerrados tendrá la boca entreabierta, cabeza ladeada y con humo saliendo de su cabeza.
 
 
