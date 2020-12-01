@@ -83,7 +83,7 @@ Si en vez de obtener Angiotensinógeno, recoge otro material, se le penalizará.
 
 Cuando obtenga la cantidad de Angiotensinógeno necesaria, habrá ganado el minijuego y podrá pasar a la siguiente fase del flujo del guión.
 
-[Diagrama_08](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
+Diagrama: [Diagrama_08](https://app.diagrams.net/#G1I9FwTUjwNvejYzbiq8vuRl6CqYoXqKIG)
 
 Scripts:   
 (PRO_01_Minijuego_01_ApariciónRecursos, PRO_01_Minijuego_01_ContadorRecursos, PRO_01_Minijuego_01_RecogerRecursos, PRO_01_Minijuego_01_RecursoErróneo)
