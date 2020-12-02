@@ -106,7 +106,8 @@ Filtro de Alerta de los Riñones (ART_02_Ambiental_Riñones_Background_FiltroAle
 
 ### Assets
 
-- Angiotensinógeno (ART_02_Assets_Angiotensinógeno) será la representación del recurso que el jugador debe intentar obtener. Su forma estará basada en las referencias anatómicas proporcionadas.
+- Angiotensinógeno (ART_02_Assets_Angiotensinógeno) será la representación del recurso que el jugador debe intentar obtener. Su forma estará basada en las referencias anatómicas proporcionadas.  
+![Angiotensin-gene](https://user-images.githubusercontent.com/61906083/100813047-be48f080-343e-11eb-9f75-cf6e563c5792.JPG)
 - Angiotensina I (ART_02_Assets_Hígado_Angiotensina I) será la representación del recurso resultante de combinar la Renina y el Angiotensinógeno.
 - Otro Recurso 1 (ART_02_Assets_Hígado_OtroRecurso_01) representará uno de los recursos que el jugador debe evitar recoger durante el minijuego.
 - Otro Recurso 2 (ART_02_Assets_Hígado_OtroRecurso_02) representará otro de los recursos que el jugador debe evitar recoger durante el minijuego.
