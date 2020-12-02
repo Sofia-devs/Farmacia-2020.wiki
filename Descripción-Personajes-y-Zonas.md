@@ -30,6 +30,7 @@ En él se distribuyen individuos ermitaños que obtienen sustento de la naturale
 # Hígado: Desierto 
 
 El río que llega del estómago y el intestino pasa por un desfiladero desértico en el que es llevado a través de un suelo con estructuras hexagonales, un panal en donde se depositan los residuos a eliminar del río. Están construidos a cada lado de este y varios científicos, calvos, de tez tostada y con vestimentas blancas arábigas, comprueban las celdas hexagonales y mueven cestos del río a estas. 
+![Pescador](https://user-images.githubusercontent.com/61906083/100810835-973bf000-3439-11eb-92c2-b33e1cdeb5da.JPG)
 
 # Estómago: Lago y población colindante
 
