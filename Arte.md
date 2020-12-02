@@ -106,9 +106,12 @@ Filtro de Alerta de los Riñones (ART_02_Ambiental_Riñones_Background_FiltroAle
 
 ### Assets
 
+- Renina (ART_02_Assets_Renina) será la representación del recurso que el jugador ha producido en Valle Riñones.  
+![IMG_3359](https://user-images.githubusercontent.com/61906083/100813126-eb959e80-343e-11eb-89dd-730374a43c66.JPG)
 - Angiotensinógeno (ART_02_Assets_Angiotensinógeno) será la representación del recurso que el jugador debe intentar obtener. Su forma estará basada en las referencias anatómicas proporcionadas.  
 ![Angiotensin-gene](https://user-images.githubusercontent.com/61906083/100813047-be48f080-343e-11eb-9f75-cf6e563c5792.JPG)
-- Angiotensina I (ART_02_Assets_Hígado_Angiotensina I) será la representación del recurso resultante de combinar la Renina y el Angiotensinógeno.
+- Angiotensina I (ART_02_Assets_Hígado_Angiotensina I) será la representación del recurso resultante de combinar la Renina y el Angiotensinógeno.  
+![IMG_3358](https://user-images.githubusercontent.com/61906083/100813066-c7d25880-343e-11eb-920c-ddbe5d1d1b75.JPG)
 - Otro Recurso 1 (ART_02_Assets_Hígado_OtroRecurso_01) representará uno de los recursos que el jugador debe evitar recoger durante el minijuego.
 - Otro Recurso 2 (ART_02_Assets_Hígado_OtroRecurso_02) representará otro de los recursos que el jugador debe evitar recoger durante el minijuego.
 
