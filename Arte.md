@@ -20,7 +20,8 @@
 
 ### Avatar
 
-- Animación [Avatar_Estado_01](https://github.com/Sofia-devs/Farmacia-2020/wiki/Mec%C3%A1nicas#presi%C3%B3n-del-sistema) (ART_01_Avatar_Feliz_Frame_01, ART_01_Avatar_Feliz_Frame_02) una sencilla animación de escasos frames, que ayudará a proporcionar feedback al jugador cuando complete una misión. 
+- Animación [Avatar_Estado_01](https://github.com/Sofia-devs/Farmacia-2020/wiki/Mec%C3%A1nicas#presi%C3%B3n-del-sistema) (ART_01_Avatar_Feliz_Frame_01, ART_01_Avatar_Feliz_Frame_02) una sencilla animación de escasos frames, que ayudará a proporcionar feedback al jugador cuando complete una misión.  
+![Expavataramarillo](https://user-images.githubusercontent.com/61906083/100810322-88a10900-3438-11eb-9167-68c79626b545.PNG)
 
 ### Productor Renina
 
