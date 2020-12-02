@@ -64,7 +64,8 @@ Concepto de Interfaz para el Tutorial:
 
 ### Avatar
 
-- Animación Avatar [Estado_04](https://github.com/Sofia-devs/Farmacia-2020/wiki/Mec%C3%A1nicas#presi%C3%B3n-del-sistema) (ART_01_Avatar_Aburrido_Frame_01, ART_01_Avatar_Aburrido_Frame_02) proporcionará feedback al jugador en caso de inactividad, a modo de recordatorio.
+- Animación Avatar [Estado_04](https://github.com/Sofia-devs/Farmacia-2020/wiki/Mec%C3%A1nicas#presi%C3%B3n-del-sistema) (ART_01_Avatar_Aburrido_Frame_01, ART_01_Avatar_Aburrido_Frame_02) proporcionará feedback al jugador en caso de inactividad, a modo de recordatorio.  
+![Expavatarverde](https://user-images.githubusercontent.com/61906083/100810328-8b9bf980-3438-11eb-8afc-e3f1e2f04051.PNG)
 
 ## UI
 
@@ -76,7 +77,8 @@ Concepto de Interfaz para el Tutorial:
 
 ### Avatar
 
-- Avatar Preocupado [Estado_02](https://github.com/Sofia-devs/Farmacia-2020/wiki/Mec%C3%A1nicas#presi%C3%B3n-del-sistema) (ART_01_Avatar_Preocupado_Frame_01, ART_01_Avatar_Preocupado_Frame_02) el avatar se mostrará preocupado cuando se produzca una crisis hipertensiva, para ofrecer feedback al jugador de que existe un problema.
+- Avatar Preocupado [Estado_02](https://github.com/Sofia-devs/Farmacia-2020/wiki/Mec%C3%A1nicas#presi%C3%B3n-del-sistema) (ART_01_Avatar_Preocupado_Frame_01, ART_01_Avatar_Preocupado_Frame_02) el avatar se mostrará preocupado cuando se produzca una crisis hipertensiva, para ofrecer feedback al jugador de que existe un problema.  
+![Expavatrojo](https://user-images.githubusercontent.com/61906083/100810331-8ccd2680-3438-11eb-8788-cca966642377.PNG)
 
 ### Productor Renina
 
@@ -86,7 +88,7 @@ Concepto de Interfaz para el Tutorial:
 
 ### Ambiental
 
-Filtro de Alerta de los Riñones (ART_02_Ambiental_Riñones_Background_FiltroAlerta_01) se trata de una forma de ofrecer feedback al jugador de que existe un problema. Consiste en un filtro de color rojo que se aplicará al color base de Valle Riñones, alertándole de un problema. 
+Filtro de Alerta de los Riñones (ART_02_Ambiental_Riñones_Background_FiltroAlerta_01) se trata de una forma de ofrecer feedback al jugador de que existe un problema. Consiste en un filtro de color rojo que se aplicará al color base de Valle Riñones, alertándole de un problema.
 
 
 
