@@ -29,8 +29,17 @@ En él se distribuyen individuos ermitaños que obtienen sustento de la naturale
 
 # Hígado: Desierto 
 
-El río que llega del estómago y el intestino pasa por un desfiladero desértico en el que es llevado a través de un suelo con estructuras hexagonales, un panal en donde se depositan los residuos a eliminar del río. Están construidos a cada lado de este y varios científicos, calvos, de tez tostada y con vestimentas blancas arábigas, comprueban las celdas hexagonales y mueven cestos del río a estas. 
+El río que llega del estómago y el intestino pasa por un desfiladero desértico en el que es llevado a través de un suelo con estructuras hexagonales, un panal en donde se depositan los residuos a eliminar del río. 
+
+![higado](https://user-images.githubusercontent.com/52065262/101916501-4e1d3600-3bc7-11eb-947d-1364b90b4ed7.png)
+
+Están construidos a cada lado de este y varios científicos, calvos, de tez tostada y con vestimentas blancas arábigas, comprueban las celdas hexagonales y mueven cestos del río a estas. 
+
+![IMG_3372](https://user-images.githubusercontent.com/61906083/102064257-5eb3f300-3df7-11eb-81c7-9fdc0c41d1ad.JPG)
+
+A las orillas del río viven unos amables pescadores, con ropas anchas para realizar cómodamente su labor. 
 ![Pescador](https://user-images.githubusercontent.com/61906083/100810835-973bf000-3439-11eb-92c2-b33e1cdeb5da.JPG)
+
 
 # Estómago: Lago y población colindante
 
@@ -44,7 +53,7 @@ Con el agua que llega desde el lago hay una basta extensión de campos de cultiv
 
 Territorio compuesto por dos grandes montañas que encierran un profundo valle. En su entrada tienen un trasvase del río que ayuda a que el agua entre en el valle y después regrese a este. Sus habitantes la usan para mover los mecanismos hidráulicos de las minas de ambas montañas. La vida en el poblado gira en torno a la minería y los productos que pueden forjar con los minerales obtenidos. El agua usada para mover los mecanismos se ensucia, y para no contaminar el río, la llevan a una pequeña balsa (vejiga) donde se filtran las impurezas.  
 ![](https://user-images.githubusercontent.com/61906083/100172619-03ae7080-2ec9-11eb-90fa-827baf7f5f28.jpg)
-![pueblo riñón  (1)](https://user-images.githubusercontent.com/52065262/100804211-c5ff9980-342c-11eb-824c-637735518d8f.png)
+![pueblo riñón ](https://user-images.githubusercontent.com/52065262/101916497-4c537280-3bc7-11eb-8259-e5692c36885a.png)
 
 Los habitantes visten ropas de trabajo oscurecidas por su labor en la mina. 
 
