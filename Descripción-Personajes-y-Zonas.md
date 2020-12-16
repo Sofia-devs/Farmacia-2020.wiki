@@ -38,7 +38,10 @@ Están construidos a cada lado de este y varios científicos, calvos, de tez tos
 ![IMG_3372](https://user-images.githubusercontent.com/61906083/102064257-5eb3f300-3df7-11eb-81c7-9fdc0c41d1ad.JPG)
 
 A las orillas del río viven unos amables pescadores, con ropas anchas para realizar cómodamente su labor. 
-![Pescador](https://user-images.githubusercontent.com/61906083/100810835-973bf000-3439-11eb-92c2-b33e1cdeb5da.JPG)
+
+![IMG_3379](https://user-images.githubusercontent.com/61906083/102369049-d16dcb80-3fbb-11eb-8e4b-a7f1ec29b5de.JPG)
+![IMG_3380](https://user-images.githubusercontent.com/61906083/102369065-d468bc00-3fbb-11eb-8f1c-d320c535552b.JPG)
+![IMG_3381](https://user-images.githubusercontent.com/61906083/102369081-d7fc4300-3fbb-11eb-9fc0-fb1f10cfd5fe.JPG)
 
 
 # Estómago: Lago y población colindante
